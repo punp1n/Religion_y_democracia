@@ -1,0 +1,25 @@
+# Datos y documentos (no subir al repo)
+data/
+*.pdf
+*.doc
+*.docx
+*.ppt
+*.pptx
+*.xls
+*.xlsx
+*.csv
+*.tsv
+*.dta
+*.sav
+*.rds
+*.RData
+*.sas7bdat
+*.parquet
+*.feather
+*.sqlite
+*.db
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
