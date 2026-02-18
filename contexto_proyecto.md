@@ -2,15 +2,16 @@
 
 ## Tema y objetivo
 
-- Tema: religion y voto de derecha radical en Chile (presidencial 2025, primera vuelta).
-- Objetivo: estimar asociaciones a nivel comunal entre composicion religiosa y apoyo a Kast/Kaiser.
+- Tema: religion declarada y apoyo a bloques ideologicos en Chile (presidencial 2025, primera vuelta).
+- Objetivo: describir asociaciones comunales entre religiosidad declarada (y religiones especificas) y apoyo a candidatos/grupos de derecha.
 - Alcance: inferencia ecologica; se reportan asociaciones agregadas, no causalidad individual.
 
 ## Pregunta central
 
-¿La composicion religiosa comunal (en especial el % evangelica) se asocia con mayor apoyo a la
-derecha radical, controlando por factores socioeconomicos, demograficos, territoriales y de
-seguridad?
+- ¿Las comunas con mayor porcentaje de poblacion que declara una religion muestran mayor apoyo
+  a candidatos de derecha?
+- ¿Que religiones se asocian con mayor apoyo a candidatos o bloques ideologicos, y cual es la que
+  mas se vincula con la derecha extrema?
 
 ## Unidad de analisis
 
@@ -26,16 +27,19 @@ seguridad?
 
 ## Variables clave
 
-- Dependientes: ExtRightShare, KastShare, KaiserShare (proporciones sobre votos validos).
-- Explicativa principal: % evangelica (alternativas: % catolica, % sin religion).
+- Dependientes: shares de voto por candidato y por bloques ideologicos (izquierda, centro, derecha
+  tradicional, derecha populista, derecha extrema).
+- Explicativas: % que declara religion, % sin religion, y shares por religion especifica
+  (catolica, evangelica, etc.).
 - Controles: migracion, pueblos originarios, escolaridad, pobreza H, ruralidad, denuncias,
   turnout 2025.
 
 ## Estrategia metodologica
 
+- Descriptivos univariados y bivariados entre religion declarada y apoyo a bloques ideologicos.
 - Modelos para proporciones: fractional logit o binomial/quasi-binomial.
-- Secuencia: base (religion), controles, por candidato, interacciones contextuales
-  (% evangelica x ruralidad/pobreza/denuncias).
+- Secuencia: base (religion declarada), controles, por candidato/bloque, interacciones contextuales
+  (religion x ruralidad/pobreza/denuncias).
 - Robustez espacial: Moran's I y modelos espaciales o efectos regionales con errores robustos.
 - Opcional: ecological inference como complemento.
 
