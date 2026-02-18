@@ -1,25 +1,22 @@
-# Datos y documentos (no subir al repo)
-data/
-*.pdf
-*.doc
-*.docx
-*.ppt
-*.pptx
-*.xls
-*.xlsx
-*.csv
-*.tsv
-*.dta
-*.sav
-*.rds
-*.RData
-*.sas7bdat
-*.parquet
-*.feather
-*.sqlite
-*.db
-*.zip
-*.7z
-*.rar
-*.tar
-*.gz
+# Politica de versionado: solo scripts Python y figuras PNG
+
+# Ignorar todo por defecto
+*
+
+# Permitir recorrer directorios
+!*/
+
+# Mantener este archivo versionado
+!.gitignore
+
+# Excluir entornos y carpetas de herramientas
+.venv/
+python_uso/
+.claude/
+.vscode/
+
+# Permitir scripts Python dentro de cualquier carpeta llamada scripts
+!**/scripts/**/*.py
+
+# Permitir imagenes PNG
+!**/*.png
